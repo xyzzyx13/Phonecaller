@@ -1,0 +1,2632 @@
+
+===== ГОРОД: Москва =====
+
+--- Москва | PAGE 1 ---
+[OK] https://plan-bankrotstva.ru/
+[ERROR] https://allbankrot.ru/company/bankrot-konsalt/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://2lex.ru/zakon-o-bankrotstve-fiz-litz/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://2lex.ru/ (домен уже проверен)
+[ERROR] https://bankrotserv.ru/moscow/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://favorit-consult.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://2lex.ru/tags/kredity-tag/articles/ (домен уже проверен)
+[SKIP] https://2lex.ru/about/ (домен уже проверен)
+[OK] https://bankrotstvo-476.ru/uslugi/
+[SKIP] https://favorit-consult.ru/article/posledstviya-bankrotstva-fizicheskih-licz-plyusy-i-minusy/ (домен уже проверен)
+[ERROR] https://xn----dtbeec7ak4ay9j.xn--p1ai/uslugi/bankrotstvo-fizicheskikh-lits/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://bolshoedelo.com/services/kredit/bankrotstvo-fizicheskikh-lits/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://bankrotserv.ru/blog/protsedura-bankrotstva-fizicheskogo-litsa/ (домен уже проверен)
+[ERROR] https://profi.ru/buhgaltery_i_yuristy/bankrotstvo-fizicheskih-lic/?srsltid=AfmBOortrsBHNz2W54Cz9rbyMXwOPs8IG9QUhzrnlNLD9CriHx_5-8O4 -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://2lex.ru/regs/ (домен уже проверен)
+[SKIP] https://bankrotstvo-476.ru/tsena-bankrotstva-fizicheskikh-lits/ (домен уже проверен)
+[ERROR] https://dolgam.net/uslugi/bankrotstvo-fizicheskih-lic/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://www.google.nl/intl/ru/about/products?tab=wh -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://www.dvitex.ru/service_fiz/bankrotstvo-fizicheskikh-lits/bankrotstvo-fizicheskikh-lits/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+
+--- Москва | PAGE 2 ---
+[OK] https://www.xn--80abntbpiaiicwf.xn--p1ai/
+[ERROR] https://aristokrat.group/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://sovz.ru/bankrotstvo-fizicheskih-lic/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://nechaev-partners.ru/private-clients/bankrotstvo-grazhdan-i-ip/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://kompasprava.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://xn--80aack7aript.xn--p1ai/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://proffbankrot.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://uslugi.yandex.ru/213-moscow/category/yuristyi/kreditnyie-sporyi/bankrotstvo-fizicheskih-lits--3300 -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[ERROR] https://bankirro.ru/service/bankrotstvo-fizicheskih-lits/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://www.kp.ru/money/uslugi-moskva/bankrotstvo-fizicheskikh-lits-pod-klyuch-v-moskve/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+
+--- Москва | PAGE 3 ---
+[ERROR] https://ur-moscow.ru/bankrotstvo-fizicheskih-lits-v-moskve/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://2lex.ru/services/ (домен уже проверен)
+[ERROR] https://kredita.net/bankrotstvo/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://osnovamoscow.ru/uslugi.php -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://bankrotstvo-476.ru/tsena-bankrotstva-fizicheskikh-lits/ (домен уже проверен)
+[ERROR] https://2gis.ru/moscow/search/%D0%91%D0%B0%D0%BD%D0%BA%D1%80%D0%BE%D1%82%D1%81%D1%82%D0%B2%D0%BE%20%D1%84%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85%20%D0%BB%D0%B8%D1%86 -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[CAPTCHA] https://moskva.polezniy-yurist.ru/
+[ERROR] https://advokat-osherov.ru/praktiki/bankrotstvo-fizicheskikh-lic/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[OK] https://www.buhclear.ru/uslugi/bankrotstva-fizicheskih-lits/
+[SKIP] https://bankrotserv.ru/ (домен уже проверен)
+
+--- Москва | PAGE 4 ---
+[OK] https://strateg.law/soprovozhdenie-bankrotstva-fizicheskih-lic-ceny-procedura-posledstvija-riski/
+[ERROR] https://www.avito.ru/moskva?q=%D0%B1%D0%B0%D0%BD%D0%BA%D1%80%D0%BE%D1%82%D1%81%D1%82%D0%B2%D0%BE -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://www.labai.ru/services/bankruptcy/turnkey-personal-bankruptcy-service/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[CAPTCHA] https://msk-legal.ru/bankrotstvo-fizicheskih-licz-v-moskve/
+[CAPTCHA] https://legalfront.ru/uslugi/bankrotstvo-fizicheskikh-litc/
+[OK] https://amulex.ru/bankrotstvo
+[SKIP] https://www.kp.ru/money/uslugi-moskva/luchshie-kompanii-po-bankrotstvu-fizicheskikh-lits-v-moskve/ (домен уже проверен)
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[OK] https://kuleshina.ru/blog/cost_bankruptcy_individual
+[OK] https://sau.expert/bankrotstvo-fizicheskikh-lits/
+[ERROR] https://notiss.ru/bankrotstvo-fizicheskih-lits/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+
+--- Москва | PAGE 5 ---
+[SKIP] https://favorit-consult.ru/article/stoimost-yuridicheskih-uslug-po-bankrotstvu-fizicheskih-lic/ (домен уже проверен)
+[ERROR] https://www.mos.ru/pgu/ru/services/link/3908/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://dtf.ru/luchshii-rating/3248664-bankrotstvo-fizicheskih-lic-v-moskve-i-podmoskove-top-luchshih-yuridicheskih-kompanii-v-2025-godu -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://xn--d1aeec9b.xn--p1ai/moskva/vnesudebnoe-bankrotstvo-fl/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[OK] https://steveprice.ru/uslugi/yuridicheskie-uslugi/bankrotstvo-fizicheskikh-lits/bankrotstvo-fizicheskikh-lits-posledstviya-dlya-dolzhnika/
+[SKIP] https://plan-bankrotstva.ru/services/ (домен уже проверен)
+[SKIP] https://www.dvitex.ru/service_fiz/bankrotstvo-fizicheskikh-lits/yuristy-po-bankrotstvu/ (домен уже проверен)
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[SKIP] https://dolgam.net/articles/bankrotstvo-fizicheskih-lic/stoimost-procedury-bankrotstva-fizicheskogo-lica/ (домен уже проверен)
+[OK] https://bankrotstvo.info/article/bankrotstvo/top-10-kompaniy-po-bankrotstvu-v-moskve/
+[SKIP] https://www.xn--80abntbpiaiicwf.xn--p1ai/blog/yurist-po-bankrotstvu-fizicheskikh-lits/ (домен уже проверен)
+
+--- Москва | PAGE 6 ---
+[CAPTCHA] https://moscowcentrow.ru/yuridicheskie-uslugi/bankrotstvo-fizicheskix-lic/
+[OK] https://moskva1.jsprav.ru/bankrotstvo-fizicheskikh-lits/rayon-konkovo/
+[OK] https://uslugio.com/moskva/23/38/bankrotstvo-fizicheskih-lic?page=4
+[SKIP] https://uslugi.yandex.ru/213-moscow/category?text=%D1%8E%D1%80%D0%B8%D1%81%D1%82%D1%8B+%D0%BF%D0%BE+%D0%B1%D0%B0%D0%BD%D0%BA%D1%80%D0%BE%D1%82%D1%81%D1%82%D0%B2%D1%83+%D1%84%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85+%D0%BB%D0%B8%D1%86 (домен уже проверен)
+[SKIP] https://steveprice.ru/uslugi/yuridicheskie-uslugi/bankrotstvo-fizicheskikh-lits/protsedura-bankrotstva-fizicheskogo-litsa/ (домен уже проверен)
+[SKIP] https://www.avito.ru/moskva_i_mo/predlozheniya_uslug/delovye_uslugi/yuridicheskie_uslugi/bankrotstvo/bankrotstvo_pod_kliuch_dlia_fiz_litsa-ASgBAgICBESYC7KfAZ4LgqABtKcSoPWLA~6nEpbziwM (домен уже проверен)
+[OK] https://bamen.ru/moskva/uslugi/delovye_uslugi/22688
+[ERROR] https://www.1-urist.ru/bankrotstvo/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[SKIP] https://2gis.ru/moscow/search/%D0%9F%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%20%D0%B2%20%D0%B1%D0%B0%D0%BD%D0%BA%D1%80%D0%BE%D1%82%D1%81%D1%82%D0%B2%D0%B5%20%D1%84%D0%B8%D0%B7%D0%BB%D0%B8%D1%86/rubricId/110425 (домен уже проверен)
+[OK] https://www.sravni.ru/bankrotstvo/region/moskva/
+
+--- Москва | PAGE 7 ---
+[OK] https://www.youtube.com/watch?v=ZKYyEvxVauE&t=0
+[SKIP] https://www.youtube.com/watch?v=ZKYyEvxVauE&t=694 (домен уже проверен)
+[OK] https://www.vtb.ru/personal/drugie-uslugi/bankrotstvo-fl/
+[OK] https://xn--90a1bg.xn--p1ai/
+[SKIP] https://www.youtube.com/watch?v=ZKYyEvxVauE&t=14 (домен уже проверен)
+[SKIP] https://proffbankrot.ru/bankrotstvo-yuridicheskih-licz/ (домен уже проверен)
+[OK] https://www.raiffeisen.ru/wiki/protsedura-bankrotstva-fizicheskogo-litsa/
+[OK] https://www.garant.ru/afb-info/guide/vse-o-bankrotstve-fizicheskih-lic/
+[SKIP] https://www.youtube.com/watch?v=ZKYyEvxVauE (домен уже проверен)
+[ERROR] https://www.nalog.gov.ru/rn77/taxation/bankruptcy/citizen_bankruptcy/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[OK] https://100yuristov.com/
+[SKIP] https://xn--d1aeec9b.xn--p1ai/moskva/banlrotstvo-fl/ (домен уже проверен)
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[OK] https://bankrot.fedresurs.ru/
+[SKIP] https://www.youtube.com/watch?v=ZKYyEvxVauE&t=345 (домен уже проверен)
+[SKIP] https://www.youtube.com/watch?v=ZKYyEvxVauE&t=97 (домен уже проверен)
+
+--- Москва | PAGE 8 ---
+[ERROR] https://fpa.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://blog.domclick.ru/nedvizhimost/post/bankrotstvo-fizlic-posledstviya-i-ogranicheniya-o-kotoryh-vazhno-znat -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://do.rea.ru/distantsionnoe-obuchenie/bankrotstvo-fizicheskih-lits -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://xn--h1alcedd.xn--d1aqf.xn--p1ai/instructions/bankrotstvo-fizicheskikh-lits-protsedura-i-posledstviya/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[TILDA] https://helpmecentr.ru/bankrotstvo-fizlic
+[SKIP] https://kredita.net/price/ (домен уже проверен)
+[ERROR] https://fcbg.ru/Usloviya-bankrotstva -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://lumendatabase.org/notices/42553870 -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[ERROR] https://zarya.ru/blog/oformit-bankrotstvo-cherez-gosuslughi -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[OK] https://www.sberbank.ru/ru/person/help/bankrotam
+[ERROR] https://stmaina.gosuslugi.ru/dlya-zhiteley/novosti-i-reportazhi/novosti-193_1691.html -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+
+--- Москва | PAGE 9 ---
+[SKIP] https://www.nalog.gov.ru/rn77/fl/interest/bankruptcyfl/ (домен уже проверен)
+[SKIP] https://xn----dtbeec7ak4ay9j.xn--p1ai/uslugi/udalennoe-bankrotstvo-fizicheskikh-lits/ (домен уже проверен)
+[ERROR] https://rskrf.ru/tips/eksperty-obyasnyayut/protsedura-bankrotstva-kak-prokhodit/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://www.sravni.ru/bankrotstvo/ (домен уже проверен)
+[OK] https://dolgrus.ru/uproshchennaya_protsedura_bankrotstva/
+[OK] https://gaurt.ru/bankrotstvo-fizicheskikh-lic
+[CAPTCHA] https://mosrst.ru/juridicheskie-uslugi/vse-o-bankrotstve-fizicheskih-lic-ot-njuansov-i-etapov-procedury-do-stoimosti-i-posledstvij
+[SKIP] https://lumendatabase.org/notices/42553870 (домен уже проверен)
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[OK] http://l-partners.ru/services/fiz/bankrotstvo-fizicheskikh-lits-/
+[OK] https://fincult.info/article/bankrotstvo-fizicheskikh-lits/
+[OK] https://alfabank.ru/help/articles/credit/bankrotstvo-fizicheskikh-lits-v-2023-godu/
+
+--- Москва | PAGE 10 ---
+[OK] https://bankrotom.ru/stoimost-bankrotstva-fiz-lic
+[OK] https://eotinish.kz/ru/help/42edba4d-a5f5-40af-b92b-a5cbe835a5b4
+[ERROR] https://xn--43-jlcennldkec6cj0j.xn--p1ai/mfc/news/dosudebnoe-bankrotstvo-fizicheskikh-lits-besplatno-tolko-v-mfts-.html -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[OK] https://bankrotconsult.ru/bankrotstvo-fiz-lic-poshagovaya-instruktsiya/
+[OK] https://xn--80apaohbc3aw9e.xn--p1ai/article/bankrotstvo-fizicheskih-lic-mify-i-realnost/
+[OK] https://mikhailov.moscow/uslugi/bankrotstvo-fizicheskih-lic
+[SKIP] https://lumendatabase.org/notices/42553870 (домен уже проверен)
+[ERROR] https://beladm.gosuslugi.ru/dlya-zhiteley/novosti-i-reportazhi/novosti-193_1264.html -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[OK] https://edin.center/irkutsk/bankrotstvo-fizicheskih-lic
+[SKIP] https://bankirro.ru/tseny/ (домен уже проверен)
+[CAPTCHA] https://glavbankrot.ru/sovety-yuristov/komu-podkhodit-bankrotstvo
+
+===== ГОРОД: Санкт-Петербург =====
+⏳ Ждём 10 секунд перед обработкой...
+
+--- Санкт-Петербург | PAGE 1 ---
+[ERROR] https://spb.b-urist.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://fpa.ru/ (домен уже проверен)
+[SKIP] https://dolgam.net/articles/bankrotstvo-fizicheskih-lic/skolko-stoit-bankrotstvo-fizicheskogo-lica/ (домен уже проверен)
+[ERROR] https://spb.kredita.net/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://bankrotserv.ru/spb/ (домен уже проверен)
+[SKIP] https://favorit-consult.ru/article/posledstviya-bankrotstva-fizicheskih-licz-plyusy-i-minusy/ (домен уже проверен)
+[ERROR] https://vc.ru/legal/1435345-luchshie-kompanii-po-bankrotstvu-fizlic-v-sankt-peterburge-reiting-luchshih-firm-v-2025-godu -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[OK] https://konsultaciya-yuristov.ru/yurist-po-bankrotstvu
+[SKIP] https://fpa.ru/stoimost/ (домен уже проверен)
+[ERROR] https://flbankrot.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://edin.center/sankt-peterburg/bankrotstvo-fizicheskih-lic (домен уже проверен)
+[HIDDEN CAPTCHA] https://stepanovgroup.ru/service/bankrotstvo-fiz-lic/
+[CAPTCHA] https://www.arbitr-spb.ru/bankrotstvo/fizlic/
+[SKIP] https://fpa.ru/o-nas/ (домен уже проверен)
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[SKIP] https://fpa.ru/dela/ (домен уже проверен)
+[SKIP] https://dolgam.net/articles/nyuansy-bankrotstva-fizicheskih-lic/osobennosti-bankrotstva-fizicheskih-lic-v-spb/ (домен уже проверен)
+[CAPTCHA] https://bereganevy.ru/yur-uslugi/bankrotstvo-fizlits/
+
+--- Санкт-Петербург | PAGE 2 ---
+[SKIP] https://www.kp.ru/money/uslugi-sankt-peterburg/luchshie-kompanii-po-bankrotstvu-fizicheskikh-lits-v-sankt-peterburge/ (домен уже проверен)
+[SKIP] https://spb.kredita.net/ (домен уже проверен)
+[SKIP] https://aristokrat.group/spb (домен уже проверен)
+[SKIP] https://www.arbitr-spb.ru/?utm_source=google_maps&utm_medium=zanevskiy&utm_campaign=maps_point (домен уже проверен)
+[SKIP] https://xn--d1aeec9b.xn--p1ai/sankt-peterburg/banlrotstvo-fl/ (домен уже проверен)
+[OK] https://yandex.ru/maps/org/konsultatsionny_tsentr_bankrotstvo_fizicheskikh_lits/1733041101/
+[ERROR] http://ibankrupt.ru/ -> Message: Reached error page: about:neterror?e=dnsNotFound&u=http%3A//ibankrupt.ru/&c=UTF-8&d=%D0%9C%D1%8B%20%D0%BD%D0%B5%20%D0%BC%D0%BE%D0%B6%D0%B5%D0%BC%20%D0%BF%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B8%D1%82%D1%8C%D1%81%D1%8F%20%D0%BA%20%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80%D1%83%20ibankrupt.ru.
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+UnknownError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:961:5
+checkReadyState@chrome://remote/content/marionette/navigate.sys.mjs:59:24
+onNavigation@chrome://remote/content/marionette/navigate.sys.mjs:348:39
+emit@resource://gre/modules/EventEmitter.sys.mjs:156:19
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteEventsParent.sys.mjs:33:25
+
+[OK] https://spisat-dolgi98.ru/
+[OK] https://pokadolgi.ru/uslugi/uslugi-bankrotstva-v-sankt-peterburge/
+[CAPTCHA] https://xn--90a1af.xn----dtbeec7ak4ay9j.xn--p1ai/uslugi/bankrotstvo-fizicheskikh-lits/
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[SKIP] https://2gis.ru/spb/search/%D0%9F%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%20%D0%B2%20%D0%B1%D0%B0%D0%BD%D0%BA%D1%80%D0%BE%D1%82%D1%81%D1%82%D0%B2%D0%B5%20%D1%84%D0%B8%D0%B7%D0%BB%D0%B8%D1%86/rubricId/110425 (домен уже проверен)
+[SKIP] https://bereganevy.ru/yur-uslugi/bankrotstvo-fizlits/ (домен уже проверен)
+
+--- Санкт-Петербург | PAGE 3 ---
+[SKIP] https://yandex.ru/maps/org/sankt_peterburgskiy_arbitrazhny_upravlyayushchiy/12833470951/prices/ (домен уже проверен)
+[OK] https://fizbankrot.com/uslugi/konsult/
+[CAPTCHA] https://meritum.ru/uslugi/praktika-bankrotstva/bankrotstvo-fizicheskih-lic/
+[CAPTCHA] https://petrpravo.ru/bankrotstvo
+[OK] https://zakonvspb.ru/
+[ERROR] https://k-finansist.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://bankrotstvo.info/article/kompanii-bfl/bankrotstvo-sankt-peterburg/ (домен уже проверен)
+[CAPTCHA] https://bp-pravo.ru/services/bankrotstvo-grazhdan
+[SKIP] https://www.arbitr-spb.ru/bankrotstvo/yurist-po-bankrotstvu-fizicheskih-lic/ (домен уже проверен)
+[SKIP] https://edin.center/s/slgQ (домен уже проверен)
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[OK] https://www.eclex.ru/
+[OK] https://spb.fcbg.ru/
+[SKIP] https://dolgam.net/articles/nyuansy-bankrotstva-fizicheskih-lic/osobennosti-bankrotstva-fizicheskih-lic-v-spb/ (домен уже проверен)
+
+--- Санкт-Петербург | PAGE 4 ---
+[SKIP] https://2lex.ru/regs/bankrotstvo-fiz-lic-pod-klyuch-v-spb/ (домен уже проверен)
+[SKIP] https://www.avito.ru/sankt-peterburg/predlozheniya_uslug/delovye_uslugi-ASgBAgICAUSYC7KfAQ?q=%D0%B1%D0%B0%D0%BD%D0%BA%D1%80%D0%BE%D1%82%D1%81%D1%82%D0%B2%D0%BE+%D1%84%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85+%D0%BB%D0%B8%D1%86 (домен уже проверен)
+[OK] https://zoon.ru/spb/law/advokatckij_kabinet_naumova_vv_na_metro_admiraltejskaya/
+[SKIP] https://zoon.ru/spb/law/type/osuschestvlenie_bankrotstva/ (домен уже проверен)
+[SKIP] https://zoon.ru/spb/law/yuridicheskaya_firma_solntsev_i_partnyory/ (домен уже проверен)
+[ERROR] https://dolzhnikov.net/regions/bankrotstvo-fizicheskih-lic-spb/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://zoon.ru/spb/law/yuridicheskoe_byuro_de-yureks_v_vasileostrovskom_rajone/ (домен уже проверен)
+[OK] https://spb.bankrotstvo-pod-kluch.ru/
+[SKIP] https://zoon.ru/spb/law/kabinet_yurista_shumilina_n_a/ (домен уже проверен)
+[ERROR] https://prava-potrebitela.ru/uslugi/bankrotstvo-fizicheskogo-lica/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://moepravo.pro/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://laptova.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://zoon.ru/spb/law/advokatskij_kabinet_malchukovoj_iriny_yurevny/ (домен уже проверен)
+[SKIP] https://zoon.ru/spb/law/yuridicheskaya_kompaniya_de-yureks_na_maloj_monetnoj_ulitse_2_lit_g-a792/ (домен уже проверен)
+[SKIP] https://zoon.ru/spb/law/kompaniya_bankrot_konsalt_na_nevskom_prospekte_95/ (домен уже проверен)
+[SKIP] https://xn--80aack7aript.xn--p1ai/%D1%81%D0%B0%D0%BD%D0%BA%D1%82-%D0%BF%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3/ (домен уже проверен)
+[SKIP] https://zoon.ru/spb/law/yuridicheskoe_byuro_de-yureks_v_sapyornom_pereulke/ (домен уже проверен)
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[SKIP] https://zoon.ru/spb/law/advokat_shaposhnikov_vo/ (домен уже проверен)
+[SKIP] https://plan-bankrotstva.ru/regions/spb/ (домен уже проверен)
+
+--- Санкт-Петербург | PAGE 5 ---
+[OK] http://licobankrot.ru/
+[CAPTCHA] https://spb.polezniy-yurist.ru/
+[OK] https://jursup.ru/services/uslugi/bankrotstvo-fizicheskikh-lits/
+[ERROR] https://spb.sovz.ru/bankrotstvo-fizicheskih-lic/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[OK] http://www.kiruchenko.ru/saint-petersburg/fiz-lica-sp.php
+[SKIP] https://dtf.ru/luchshii-rating/3478597-bankrotstvo-fizicheskih-lic-v-sankt-peterburge-top-10-reiting-luchshih-kompanii-v-2025-godu (домен уже проверен)
+[SKIP] https://pokadolgi.ru/uslugi/yuridicheskie-uslugi-po-bankrotstvu-fizicheskih-licz/ (домен уже проверен)
+[OK] https://ratingbankrot.ru/region/sankt-peterburg
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[SKIP] https://bankrotstvo-476.ru/region/spb/ (домен уже проверен)
+[TILDA] https://chaodolgspb.ru/fz
+
+--- Санкт-Петербург | PAGE 6 ---
+[SKIP] https://www.sravni.ru/bankrotstvo/region/sankt-peterburg/ (домен уже проверен)
+[SKIP] https://www.avito.ru/sankt-peterburg/predlozheniya_uslug/bankrotstvo_fizicheskih_lits_spisanie_dolgov_7601743934 (домен уже проверен)
+[SKIP] https://spisat-dolgi98.ru/stoimost-bankrotstva (домен уже проверен)
+[SKIP] https://fizbankrot.com/uslugi/bankrot-fiz-pod-kluch/ (домен уже проверен)
+[SKIP] https://fpa.ru/stoimost/ (домен уже проверен)
+[SKIP] https://www.arbitr-spb.ru/bankrotstvo/fizlic/ (домен уже проверен)
+[OK] https://spb.bankrotstvo-476.ru/
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[SKIP] https://2gis.ru/spb/search/%D0%91%D0%B0%D0%BD%D0%BA%D1%80%D0%BE%D1%82%D1%81%D1%82%D0%B2%D0%BE%20%D1%84%D0%B8%D0%B7%20%D0%BB%D0%B8%D1%86%20%D1%81%D0%B0%D0%BD%D0%BA%D1%82%20%D0%BF%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3 (домен уже проверен)
+[SKIP] https://uslugio.com/sankt-peterburg/23/38/bankrotstvo-fizicheskih-lic (домен уже проверен)
+[SKIP] https://edin.center/sankt-peterburg/uproshchennoe-bankrotstvo (домен уже проверен)
+
+--- Санкт-Петербург | PAGE 7 ---
+[OK] https://www.bankrotstvo911.ru/
+[SKIP] https://bankrot.fedresurs.ru/extrajudicialbankruptcy (домен уже проверен)
+[SKIP] https://xn--d1aeec9b.xn--p1ai/sankt-peterburg/vnesudebnoe-bankrotstvo-fl/ (домен уже проверен)
+[SKIP] https://www.vtb.ru/personal/drugie-uslugi/bankrotstvo-fl/ (домен уже проверен)
+[SKIP] https://dolgam.net/articles/regions/sankt-peterburg/ (домен уже проверен)
+[OK] https://xn--h1apee0d.tv/bankrotstvo
+[TILDA] https://xn--90a1bg.com/
+[OK] https://aif.ru/boostbook/uslugi-po-bankrotstvu-fizicheskikh-lits-v-spb.html
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[TILDA] https://au.spb.ru/o_kompanii
+[ERROR] https://biletiz.online/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+
+--- Санкт-Петербург | PAGE 8 ---
+[CAPTCHA] https://ask-aurora.ru/bankrotstvo-fizicheskih-lic
+[OK] https://ilant-pravo.ru/bankrotstvo-fizicheskikh-lic.html
+[HIDDEN CAPTCHA] https://bezkreditoff.ru/
+[SKIP] https://www.dvitex.ru/poleznoe/bankrotstvo-fizicheskikh-lits/uproshchennoe-bankrotstvo-fiz-lits/ (домен уже проверен)
+[SKIP] https://plan-bankrotstva.ru/faq/stoimost-bankrotstva-fizicheskikh-lits/ (домен уже проверен)
+[ERROR] https://yurist-spb.info/yurist-po-bankrotstvu/advokat-po-bankrotstvu-fizicheskikh-lits -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://i-bankrot.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[SKIP] https://glavbankrot.ru/uslugi (домен уже проверен)
+[CAPTCHA] https://advokat-help.spb.ru/uslugi-advokata/arbitrazhnyj-advokat-v-spb/po-bankrotstvu-fizlic/
+[ERROR] https://xn--80abe5aohbnkjb.xn--p1acf/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+
+--- Санкт-Петербург | PAGE 9 ---
+[SKIP] https://vc.ru/legal/2205842-bankrotstvo-fizicheskikh-lits-v-sankt-peterburge (домен уже проверен)
+[ERROR] https://old.gu.spb.ru/mfc/news/828489/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://bankrotstvo.info/companies/city-sankt-peterburg/ (домен уже проверен)
+[ERROR] https://logosinfo.spb.ru/bankrotstvo-fizicheskih-lic-spb/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://pravo.legal/indexfiz/bankrotstvo/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://cka.spb.ru/uslugi/grazhdanskie-dela/bankrotstvo-fizicheskih-lic/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://bankiros.ru/bankrotstvo/fizlic/spb -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[OK] https://cpfk.ru/
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[CAPTCHA] https://sankt-peterburg.netdolgoff.ru/services/bankrotstvo-fizicheskikh-lits/
+[ERROR] https://bankrotstvo-tut.ru/bankrotstvo-fizicheskix-licz/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+
+--- Санкт-Петербург | PAGE 10 ---
+[SKIP] https://au.spb.ru/ (домен уже проверен)
+[SKIP] https://kredita.net/consultation/ (домен уже проверен)
+[ERROR] https://roslex.ru/services/individual/bankrotstvo-fizicheskikh-lits/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://allbankrot.ru/region/sankt-peterburg (домен уже проверен)
+[ERROR] https://kreditvredit.ru/services/spisanie-dolgov-s-fiz-litsa/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://rezultat78.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[OK] https://sstumanov.ru/bankrotstvo-fizicheskix-lic-uslugi-yurista-i-advokata/
+[SKIP] https://spb.fcbg.ru/bankrotstvo-s-garantiei (домен уже проверен)
+[SKIP] https://zoon.ru/spb/p-business-bankrotstvo_fizicheskih_lits/ (домен уже проверен)
+[OK] https://spbczpp.ru/uslugi-iurista/bankrotstvo-fizicheskich-lits
+
+===== ГОРОД: Ростов-на-Дону =====
+⏳ Ждём 10 секунд перед обработкой...
+
+--- Ростов-на-Дону | PAGE 1 ---
+[SKIP] https://bankrotserv.ru/rostov-na-donu/ (домен уже проверен)
+[ERROR] https://pravaton.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://favorit-consult.ru/article/posledstviya-bankrotstva-fizicheskih-licz-plyusy-i-minusy/ (домен уже проверен)
+[ERROR] https://yrcreditrostov.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://spisat-dolgi61.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://donjurist.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://edin.center/rostov-na-donu/bankrotstvo-fizicheskih-lic (домен уже проверен)
+[SKIP] https://2lex.ru/regs/bankrotstvo-fiz-lic-pod-klyuch-v-rostove/ (домен уже проверен)
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[SKIP] https://www.kp.ru/money/uslugi-rostov-na-donu/luchshie-kompanii-po-bankrotstvu-fizicheskikh-lits-v-rostove-na-donu/ (домен уже проверен)
+[SKIP] https://www.dvitex.ru/poleznoe/bankrotstvo-fizicheskikh-lits/polnaya-stoimost-bankrotstva-fizicheskogo-litsa-kak-pravilno-rasschitat/ (домен уже проверен)
+[SKIP] https://xn--90a1bg.xn--p1ai/offices/rostov-na-donu/ (домен уже проверен)
+[SKIP] https://favorit-consult.ru/article/bankrotstvo-fizicheskogo-licza-5-sluchaev-otkaza/ (домен уже проверен)
+[SKIP] https://fincult.info/article/bankrotstvo-fizicheskikh-lits/ (домен уже проверен)
+[ERROR] https://rnd.b-urist.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+
+--- Ростов-на-Дону | PAGE 2 ---
+[OK] https://rostov-na-donu.bankrotconsult.ru/
+[SKIP] https://edin.center/rostov-na-donu (домен уже проверен)
+[ERROR] https://rostov-na-donu.kredita.net/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://2gis.ru/rostov/search/%D0%9F%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%20%D0%B2%20%D0%B1%D0%B0%D0%BD%D0%BA%D1%80%D0%BE%D1%82%D1%81%D1%82%D0%B2%D0%B5%20%D1%84%D0%B8%D0%B7%D0%BB%D0%B8%D1%86/rubricId/110425 (домен уже проверен)
+[ERROR] https://iqrus.ru/rostov-na-donu/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://stop-dolg.ru/articles/uslugi-v-regionakh/bankrotstvo-grazhdanina-v-rostove-na-donu/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[ERROR] https://rostov-na-donu.polezniy-yurist.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://rs161.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://yandex.ru/maps/39/rostov-na-donu/search/%D0%91%D0%B0%D0%BD%D0%BA%D1%80%D0%BE%D1%82%D1%81%D1%82%D0%B2%D0%BE%20%D1%84%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85%20%D0%BB%D0%B8%D1%86/ (домен уже проверен)
+[ERROR] https://liniaprava161.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+
+--- Ростов-на-Дону | PAGE 3 ---
+[TIMEOUT] Не удалось загрузить Google page 3 (Ростов-на-Дону) -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+
+--- Ростов-на-Дону | PAGE 4 ---
+[TIMEOUT] Не удалось загрузить Google page 4 (Ростов-на-Дону) -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+
+--- Ростов-на-Дону | PAGE 5 ---
+[TIMEOUT] Не удалось загрузить Google page 5 (Ростов-на-Дону) -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+
+--- Ростов-на-Дону | PAGE 6 ---
+[TIMEOUT] Не удалось загрузить Google page 6 (Ростов-на-Дону) -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+
+--- Ростов-на-Дону | PAGE 7 ---
+[TIMEOUT] Не удалось загрузить Google page 7 (Ростов-на-Дону) -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+
+--- Ростов-на-Дону | PAGE 8 ---
+[TIMEOUT] Не удалось загрузить Google page 8 (Ростов-на-Дону) -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+
+--- Ростов-на-Дону | PAGE 9 ---
+[TILDA] https://uk-rostbankrot.ru/about
+[OK] https://spisat-dolgi76.ru/rostov
+[SKIP] https://zoon.ru/rostov/law/yuridicheskaya_kompaniya_pallada/ (домен уже проверен)
+[OK] https://finuslugi.ru/navigator/kredity/stat_pomogaet-li-bankrotstvo-izbavitsya-ot-dolgov
+[SKIP] https://zoon.ru/rostov/law/advokatskij_kabinet_petrova_igorya_ivanovicha/ (домен уже проверен)
+[SKIP] https://zoon.ru/rostov/law/yuridicheskaya_kompaniya_po_bankrotstvu_fizicheskih_lits_biznes-yurist_na_bolshoj_sadovoj_ulitse/ (домен уже проверен)
+[SKIP] https://zoon.ru/rostov/law/yuridicheskaya_kompaniya_tsentr_finansovyh_reshenij/ (домен уже проверен)
+[CAPTCHA] https://rostov-na-donu.netdolgoff.ru/
+[OK] https://razdorov-bankrotstvo.ru/
+[SKIP] https://zoon.ru/rostov/law/yuridicheskaya_kompaniya_zolotuhin_i_partnery/ (домен уже проверен)
+[SKIP] https://zoon.ru/rostov/law/type/bankrotstvo_ooo/ (домен уже проверен)
+[SKIP] https://xn--90a1bg.xn--p1ai/ (домен уже проверен)
+[SKIP] https://zoon.ru/rostov/law/kompaniya_po_bankrotstvu_fizicheskih_lits_edinyj_tsentr_zaschity_na_krasnoarmejskoj_ulitse/ (домен уже проверен)
+[SKIP] https://zoon.ru/rostov/law/kompaniya_po_spisaniyu_kreditov_i_dolgov_avidos/ (домен уже проверен)
+[ERROR] https://xn---61-5cdvec2cmq8h.xn--p1ai/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://zoon.ru/rostov/banks/yuridicheskaya_kompaniya_po_bankrotstvu_fizicheskih_lits_biznes-yurist_v_millerovo/ (домен уже проверен)
+[SKIP] https://helpmecentr.ru/bankrotstvo-fizlic (домен уже проверен)
+[SKIP] https://zoon.ru/rostov/law/yuridicheskaya_kompaniya_po_bankrotstvu_fizicheskih_lits_biznes-yurist_v_beloj_kalitve/ (домен уже проверен)
+[ERROR] https://xn--80aewejfjigu.xn--p1ai/uslugi/bankrotstvo-yuridicheskogo-lica/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[SKIP] https://zoon.ru/rostov/law/yuridicheskaya_kompaniya_dike_na_ulitse_stanislavskogo_10_11-13/ (домен уже проверен)
+
+--- Ростов-на-Дону | PAGE 10 ---
+[ERROR] https://rostov.flamp.ru/firm/edinyjj_centr_zashhity_yuridicheskaya_sluzhba-70000001031675694 -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://dolzhnikov-net.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://xn--90a1bg.com/ (домен уже проверен)
+[SKIP] https://kredita.net/price/ (домен уже проверен)
+[ERROR] https://ukmaximum.ru/consultation/consultation-bankrostvo-fizicheskih-lic -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://bankrotstvo-476.ru/tsena-bankrotstva-fizicheskikh-lits/ (домен уже проверен)
+[TILDA] https://uprava-tm.ru/uslugi/bankrotstvo
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[OK] http://yurist-rostovdon.ru/bankrotstvo-yur.licz
+[SKIP] https://biletiz.online/ (домен уже проверен)
+[ERROR] https://www.mfcrnd.ru/index.php?ELEMENT_ID=7048 -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+
+===== ГОРОД: Казань =====
+⏳ Ждём 10 секунд перед обработкой...
+
+--- Казань | PAGE 1 ---
+[OK] https://apk-pravo.ru/services/fizicheskim-licam/yurist-po-bankrotstvu-fizicheskih-lic/
+[SKIP] https://dolgam.net/articles/bankrotstvo-fizicheskih-lic/skolko-stoit-bankrotstvo-fizicheskogo-lica/ (домен уже проверен)
+[SKIP] https://allbankrot.ru/company/bankrot-konsalt/ (домен уже проверен)
+[SKIP] https://favorit-consult.ru/article/posledstviya-bankrotstva-fizicheskih-licz-plyusy-i-minusy/ (домен уже проверен)
+[ERROR] https://kazan-bankrot.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://iqrus.ru/kazan/ (домен уже проверен)
+[OK] https://xn----7sbbavptnpcuc4cyh.xn--p1ai/%D0%B1%D0%B0%D0%BD%D0%BA%D1%80%D0%BE%D1%82%D1%81%D1%82%D0%B2%D0%BE-%D1%84%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85-%D0%BB%D0%B8%D1%86/
+[SKIP] https://www.avito.ru/kazan/predlozheniya_uslug/delovye_uslugi/yuridicheskie_uslugi/bankrotstvo/bankrotstvo_pod_kliuch_dlia_fiz_litsa-ASgBAgICBESYC7KfAZ4LgqABtKcSoPWLA~6nEpbziwM (домен уже проверен)
+[OK] https://kazan.bankrotconsult.ru/
+[ERROR] https://pravoe-delo.su/page17226019.html -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://kzn.b-urist.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://www.kp.ru/money/uslugi-kazan/luchshie-kompanii-po-bankrotstvu-fizicheskikh-lits-v-kazani/ (домен уже проверен)
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[SKIP] https://bankrotserv.ru/kazan/ (домен уже проверен)
+[SKIP] https://uslugi.yandex.ru/43-kazan/category/yuristyi/kreditnyie-sporyi/bankrotstvo-fizicheskih-lits--3300 (домен уже проверен)
+
+--- Казань | PAGE 2 ---
+[ERROR] https://tatyurgarant.ru/uslugi/dlya-grajdan/bankrotstvo-grajdan -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://plan-bankrotstva.ru/regions/kazan/ (домен уже проверен)
+[SKIP] https://dolzhnikov.net/regions/bankrotstvo-fizicheskih-lic-kazan/ (домен уже проверен)
+[ERROR] https://krispa.ru/services/fizicheskim-licam/bankrotstvo/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://xn--d1aeec9b.xn--p1ai/kazan/banlrotstvo-fl/ (домен уже проверен)
+[ERROR] https://yuristy.tatar/category/iuristy-po-bankrotstvu/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://svobodaotdolgov.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://2gis.ru/kazan/search/%D0%91%D0%B0%D0%BD%D0%BA%D1%80%D0%BE%D1%82%D1%81%D1%82%D0%B2%D0%BE%20%D1%84%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85%20%D0%B8%20%D1%8E%D1%80%D0%B8%D0%B4%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85%20%D0%BB%D0%B8%D1%86 (домен уже проверен)
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[ERROR] https://kazan.kredita.net/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://xn--90a1bg.xn--p1ai/offices/kazan/ (домен уже проверен)
+
+--- Казань | PAGE 3 ---
+[TIMEOUT] Не удалось загрузить Google page 3 (Казань) -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+
+--- Казань | PAGE 4 ---
+[TIMEOUT] Не удалось загрузить Google page 4 (Казань) -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+
+--- Казань | PAGE 5 ---
+[ERROR] https://fpk-alternativa.ru/bankrotstvo -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://glavbankrot.ru/ (домен уже проверен)
+[SKIP] https://bankrot.fedresurs.ru/ (домен уже проверен)
+[SKIP] https://bankirro.ru/fz-127-o-bankrotstve-fizicheskih-lits/zakon-o-bankrotstve-fizicheskih-lits-127-fz/ (домен уже проверен)
+[ERROR] https://bankrotcentr.com/fiz-litsa/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://www.malyk.com.ua/ru/service/civil-disputes/bankrutstvo-fizychnyh-osib -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://contralegal.ru/ru/services/pomoshch-chastnym-litsam/bankrotstvo-fizicheskikh-lits -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[ERROR] https://mfc-amur.ru/servicesmenu/bankrotstvo/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://biletiz.online/ (домен уже проверен)
+[ERROR] https://xn----dtbgeazl0m.xn--p1ai/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+
+--- Казань | PAGE 6 ---
+[TIMEOUT] Не удалось загрузить Google page 6 (Казань) -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+
+--- Казань | PAGE 7 ---
+[SKIP] https://fpa.ru/ (домен уже проверен)
+[SKIP] https://dolgrus.ru/uproshchennaya_protsedura_bankrotstva/ (домен уже проверен)
+[ERROR] https://xn----jtbhoknii0c3bxa.xn--p1ai/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://verita.agency/bankrotstvo -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://kvadratkurilina.ru/chelyabinsk/bankrupt-services/besplatnaya-konsultatsiya-po-bankrotstvu/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://fizbankrot.com/ (домен уже проверен)
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[ERROR] https://xn--h1aeawgfg.xn----dtbeec7ak4ay9j.xn--p1ai/uslugi/bankrotstvo-fizicheskikh-lits/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://kazan.myguru.ru/services/pomoshch-yurista/bankrotstvo-fizicheskikh-lits/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://flbankrot.ru/services/ (домен уже проверен)
+[SKIP] https://fcbg.ru/Bankrotstvo-fizicheskih-lic (домен уже проверен)
+
+--- Казань | PAGE 8 ---
+[SKIP] https://nechaev-partners.ru/private-clients/bankrotstvo-grazhdan-i-ip/ (домен уже проверен)
+[ERROR] https://kzn.bankrotof.net/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://financentr.ru/bankrotstvo-pod-klyuch -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] http://stop-dolg.ru/services/bankrotstvo/ (домен уже проверен)
+[ERROR] https://fcbregion.ru/service/bankrotstvo-fizicheskih-licz-s-garantiej/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://www.gestion.ru/likvidatsiya-firm/bankrotstvo-fizlic/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://svoiluditn.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[OK] https://904900.ru/stoimost_proceduri
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[OK] https://spisat-dolgi03.ru/severobaykalsk
+[OK] https://gorinkirill.ru/
+
+--- Казань | PAGE 9 ---
+[SKIP] https://aristokrat.group/ (домен уже проверен)
+[OK] https://www.klerk.ru/buh/articles/648130/?srsltid=AfmBOorFQylxtxTFDwx3gKZoFQsPmrt-r-wCjfx7dkMB4awXeGjGdb2i
+[OK] https://osvobodim.com/bankrotstvo-fizicheskix-licz.html
+[ERROR] https://fixbankrot.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://www.garant.ru/afb-info/guide/yurist-po-bankrotstvu-fizicheskih-lic/ (домен уже проверен)
+[ERROR] https://spisat-dolgi55.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[CAPTCHA] https://xn---62-5cde0a7abylniflmg5p.xn--p1ai/nashi-uslugi/
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[OK] https://pravo163.ru/uslugi/yuridicheskie-uslugi-fizicheskim-litsam/advokat-po-kreditam/bankrotstvo-fizicheskikh-lits/
+[ERROR] https://mfc.tatarstan.ru/others/insolvency/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[OK] https://spisat-dolgi135.ru/
+
+--- Казань | PAGE 10 ---
+[SKIP] https://edin.center/bankrotstvo-fizicheskih-lic (домен уже проверен)
+[OK] https://spisat-dolgi01.ru/
+[OK] https://spisat-dolgi18.ru/
+[ERROR] https://jus-alliance.ru/bankruptcy-fiz -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://kazan.polezniy-yurist.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://kazan.bankrotstvo-pod-kluch.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://grade.law/services/bankrotstvo-fizlic -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://xn-----6kcaciuoocuevpdbitj2byw.xn--p1ai/services/bankruptcy-of-individuals/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://kazan.mfcfin.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[ERROR] https://zilantgroup.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+
+===== ГОРОД: Новосибирск =====
+⏳ Ждём 10 секунд перед обработкой...
+
+--- Новосибирск | PAGE 1 ---
+[OK] https://us-nachalo.ru/
+[ERROR] https://legalmethod.pro/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[OK] https://kemerovo.dolgrus.ru/
+[SKIP] https://fincult.info/article/bankrotstvo-fizicheskikh-lits/ (домен уже проверен)
+[SKIP] https://fpk-alternativa.ru/bankrotstvo (домен уже проверен)
+[SKIP] https://www.kp.ru/money/uslugi-novosibirsk/luchshie-kompanii-po-bankrotstvu-fizicheskikh-lits-v-novosibirske/ (домен уже проверен)
+[SKIP] https://xn--90a1bg.xn--p1ai/offices/novosibirsk/ (домен уже проверен)
+[SKIP] https://favorit-consult.ru/article/posledstviya-bankrotstva-fizicheskih-licz-plyusy-i-minusy/ (домен уже проверен)
+[SKIP] https://dolgrus.ru/ (домен уже проверен)
+[SKIP] https://dolgrus.ru/bankrotstvo_ooo/ (домен уже проверен)
+[SKIP] http://stop-dolg.ru/services/bankrotstvo/ (домен уже проверен)
+[SKIP] https://www.dvitex.ru/poleznoe/bankrotstvo-fizicheskikh-lits/polnaya-stoimost-bankrotstva-fizicheskogo-litsa-kak-pravilno-rasschitat/ (домен уже проверен)
+[SKIP] https://zarya.ru/services/spisanie-dolgov-i-bankrotstvo/novosibirsk (домен уже проверен)
+[SKIP] https://favorit-consult.ru/article/bankrotstvo-fizicheskogo-licza-5-sluchaev-otkaza/ (домен уже проверен)
+[SKIP] https://2gis.ru/novosibirsk/search/%D0%91%D0%B0%D0%BD%D0%BA%D1%80%D0%BE%D1%82%D1%81%D1%82%D0%B2%D0%BE%20%D1%84%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85%20%D0%BB%D0%B8%D1%86 (домен уже проверен)
+[SKIP] https://dolgrus.ru/bankrotstvo_ip/ (домен уже проверен)
+[SKIP] https://dolgrus.ru/price/ (домен уже проверен)
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[SKIP] https://iqrus.ru/novosibirsk/ (домен уже проверен)
+
+--- Новосибирск | PAGE 2 ---
+[SKIP] https://plan-bankrotstva.ru/regions/novosibirsk/ (домен уже проверен)
+[ERROR] https://novosibirsk.kredita.net/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[ERROR] https://xn--90absbknhbvge.xn----dtbeec7ak4ay9j.xn--p1ai/uslugi/bankrotstvo-fizicheskikh-lits/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[TILDA] https://opora54.ru/bankrotstvo-fizicheskih-lic
+[SKIP] https://aristokrat.group/nsk (домен уже проверен)
+[SKIP] https://bankrotserv.ru/novosibirsk/ (домен уже проверен)
+[TILDA] https://finprav.com/bankrotstvo-fizicheskih-lic
+[HIDDEN CAPTCHA] https://novosibirsk.top-bankrotstvo.ru/
+[ERROR] https://bankrotoff.org/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[OK] https://mfcalmaz.ru/bankrotstvo-fizicheskih-lic/
+
+--- Новосибирск | PAGE 3 ---
+[SKIP] https://bankrotstvo.info/article/kompanii-bfl/top-10-kompaniy-po-bankrotstvu-v-novosibirske/ (домен уже проверен)
+[SKIP] https://uslugi.yandex.ru/65-novosibirsk/category?text=%D0%B1%D0%B0%D0%BD%D0%BA%D1%80%D0%BE%D1%82%D1%81%D1%82%D0%B2%D0%BE+%D1%84%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE+%D0%BB%D0%B8%D1%86%D0%B0 (домен уже проверен)
+[TILDA] https://xn--d1ahbiufcfh8j.xn--p1ai/
+[OK] https://group-arcom.ru/services/bankrotstvo/bankrotstvo-fizicheskix-licz
+[SKIP] http://www.kiruchenko.ru/novosibirsk/fiz-lica-novs.php (домен уже проверен)
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[OK] https://novosibirsk.bankrotconsult.ru/
+[SKIP] https://financentr.ru/bankrotstvo-pod-klyuch/novosibirsk (домен уже проверен)
+[SKIP] https://mfcalmaz.ru/bankrotstvo-fizicheskih-lic-pod-kljuch/ (домен уже проверен)
+[OK] https://yurlab.ru/bankrotstvo_grazhdan/
+[SKIP] https://profi.ru/geo-nsk/buhgaltery_i_yuristy/bankrotstvo-fizicheskih-lic/?srsltid=AfmBOorjrKinfZsaZUcqTwM6_mNDBuHH7lbdyhUfjWMH2cZBNU0TuiBX (домен уже проверен)
+
+--- Новосибирск | PAGE 4 ---
+[SKIP] https://2gis.ru/novosibirsk/search/%D0%9F%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%20%D0%B2%20%D0%B1%D0%B0%D0%BD%D0%BA%D1%80%D0%BE%D1%82%D1%81%D1%82%D0%B2%D0%B5%20%D1%84%D0%B8%D0%B7%D0%BB%D0%B8%D1%86/rubricId/110425 (домен уже проверен)
+[OK] http://www.legal-novosibirsk.ru/index/bankruptcy_of_individuals/0-95
+[OK] https://griasta.ru/bankrotstvo-fizicheskih-lic/
+[OK] https://egida-bfl.ru/
+[SKIP] https://www.sravni.ru/bankrotstvo/region/novosibirsk/ (домен уже проверен)
+[OK] https://spisat-dolgi54.ru/stoimost-bankrotstva
+[SKIP] https://dolgrus.ru/price/ (домен уже проверен)
+[ERROR] https://novosibirsk.glavbankrot.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[TILDA] https://xn--80agg1abfrufe.xn--p1ai/
+[SKIP] https://xn--d1aeec9b.xn--p1ai/novosibirsk/vnesudebnoe-bankrotstvo-fl/ (домен уже проверен)
+
+--- Новосибирск | PAGE 5 ---
+[SKIP] https://xn--d1aeec9b.xn--p1ai/novosibirsk/ (домен уже проверен)
+[SKIP] https://2lex.ru/regs/bankrotstvo-fiz-lic-pod-klyuch-v-novosibirske/ (домен уже проверен)
+[OK] https://novosibirsk.dolg-centr.ru/
+[SKIP] https://dtf.ru/luchshii-rating/3550823-bankrotstvo-fizicheskih-lic-v-novosibirske-top-15-reiting-luchshih-yuridicheskih-kompanii-v-2025-godu (домен уже проверен)
+[SKIP] https://xn--90absbknhbvge.xn----dtbeec7ak4ay9j.xn--p1ai/ (домен уже проверен)
+[TILDA] https://zaymam.net/page16442764.html
+[SKIP] https://aristokrat.group/nsk/konsultaciya-po-bankrotstvu-fizicheskih-lic (домен уже проверен)
+[OK] https://www.vbr.ru/bankrotstvo/novosibirsk/
+[OK] https://novosibirsk.fcbg.ru/bankrotstvo-cherez-mfc
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[SKIP] https://vc.ru/legal/1453318-top-10-kompanii-po-bankrotstvu-fizlic-v-novosibirske-reiting-luchshih (домен уже проверен)
+
+--- Новосибирск | PAGE 6 ---
+[SKIP] https://spisat-dolgi54.ru/distancionnoe-bankrotstvo (домен уже проверен)
+[SKIP] https://www.nalog.gov.ru/html/sites/www.rn37.nalog.ru/info/Publichn.obsugdeniya/Doclad_BFL.pdf (домен уже проверен)
+[SKIP] https://zoon.ru/nsk/law/yuridicheskaya_kompaniya_pravo_person_na_krasnom_prospekte/ (домен уже проверен)
+[SKIP] https://profi.ru/geo-nsk/buhgaltery_i_yuristy/bankrotstvo-fizicheskih-lic/specialists/?srsltid=AfmBOoqAuD9k4rO6AJNX2UQiFXRht5KoDsJlsSZ4Xx3LukEJDISetrCQ (домен уже проверен)
+[SKIP] https://uslugio.com/novosibirsk/23/38/bankrotstvo-fizicheskih-lic (домен уже проверен)
+[CAPTCHA] https://xn--80ajpfhbgomfh1b.xn--p1ai/novosibirsk/stoimost-protsedury-bankrotstva-fizicheskogo-litsa-pod-klyuch/
+[SKIP] https://zoon.ru/nsk/law/fpk_alternativa_v_berdske/ (домен уже проверен)
+[SKIP] https://legalmethod.pro/bankrotstvo-cherez-sud/ (домен уже проверен)
+[SKIP] https://zoon.ru/nsk/law/yuridicheskaya_kompaniya_po_bankrotstvu_fizicheskih_lits_biznes-yurist_v_toguchine/ (домен уже проверен)
+[SKIP] https://zoon.ru/nsk/law/yuridicheskaya_kompaniya_po_bankrotstvu_fizicheskih_lits_biznes-yurist_v_ordynskom/ (домен уже проверен)
+[SKIP] https://zoon.ru/nsk/law/yuridicheskij_tsentr_garantiya-a/ (домен уже проверен)
+[SKIP] https://zoon.ru/nsk/law/yuridicheskaya_kompaniya_po_bankrotstvu_fizicheskih_lits_biznes-yurist_v_karasuke/ (домен уже проверен)
+[SKIP] https://zoon.ru/nsk/law/yuridicheskaya_kompaniya_po_bankrotstvu_fizicheskih_lits_biznes-yurist_v_chanah/ (домен уже проверен)
+[OK] https://nvb.fizbankrot.pro/
+[SKIP] https://zoon.ru/nsk/law/type/osuschestvlenie_bankrotstva/ (домен уже проверен)
+[CAPTCHA] https://novosibirsk.netdolgoff.ru/services/bankrotstvo-fizicheskikh-lits/
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[SKIP] https://zoon.ru/nsk/law/yuridicheskaya_kompaniya_po_bankrotstvu_fizicheskih_lits_biznes-yurist_v_tatarske-42c9/ (домен уже проверен)
+[SKIP] https://yandex.ru/maps/org/tsentr_zakonnogo_spisaniya_dolgov/224394989059/ (домен уже проверен)
+
+--- Новосибирск | PAGE 7 ---
+[SKIP] https://dolgam.net/articles/nyuansy-bankrotstva-fizicheskih-lic/yuridicheskie-uslugi-po-bankrotstvu/ (домен уже проверен)
+[SKIP] https://xn----7sbbavptnpcuc4cyh.xn--p1ai/%D0%B1%D0%B0%D0%BD%D0%BA%D1%80%D0%BE%D1%82%D1%81%D1%82%D0%B2%D0%BE-%D1%84%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85-%D0%BB%D0%B8%D1%86/ (домен уже проверен)
+[SKIP] https://xn--90a1bg.com/novosibirsk (домен уже проверен)
+[OK] https://uristcenter.com/services/uslugi-bankrot
+[SKIP] https://gaurt.ru/bankrotstvo-fizicheskikh-lic (домен уже проверен)
+[SKIP] https://fizbankrot.com/ (домен уже проверен)
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[OK] https://harant.ru/lawyers/novosibirsk/cat/bankrotstvo-fizicheskih-lic/
+[OK] https://novosibirsk.flamp.ru/firm/dolgovnet_kompaniya_po_bankrotstvu_fizicheskikh_lic_spisaniyu_zadolzhennostejj-70000001025712597
+[OK] https://everest-nsk.ru/page/bankrotstvo-fizicheskih-lic
+[CAPTCHA] https://yrist-kollegia39.ru/bankrotstvo-fiz-licz/
+
+--- Новосибирск | PAGE 8 ---
+[SKIP] https://novosibirsk.fcbg.ru/ (домен уже проверен)
+[SKIP] https://bolshoedelo.com/news/inform/bankrotstvo-fizicheskikh-lits-chto-eto-takoe-i-kak-nachat-protseduru/ (домен уже проверен)
+[SKIP] https://nechaev-partners.ru/private-clients/bankrotstvo-grazhdan-i-ip/ (домен уже проверен)
+[SKIP] https://www.youtube.com/channel/UCItNnP3nTjrnpz2qcBImOkg (домен уже проверен)
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[OK] https://xn----7sbcf5ajujbreifhbg4r.xn--p1ai/dolzhnikam-bankrotstvo-fizicheskih-lic.html
+[SKIP] https://www.dvitex.ru/poleznoe/bankrotstvo-fizicheskikh-lits/polnaya-stoimost-bankrotstva-fizicheskogo-litsa-kak-pravilno-rasschitat/ (домен уже проверен)
+[OK] https://d-prav.ru/services/bankrotstvo/
+[SKIP] https://edin.center/articles/bankrotstvo-fizicheskih-lic-poshagovaya-instrukciya (домен уже проверен)
+[SKIP] https://www.xn--80abntbpiaiicwf.xn--p1ai/blog/tsentr-bankrotstva-fizicheskikh-lits/ (домен уже проверен)
+[SKIP] https://favorit-consult.ru/article/poshagovaya-instrukciya-po-procedure-bankrotstva-fizicheskih-lic/ (домен уже проверен)
+
+--- Новосибирск | PAGE 9 ---
+[SKIP] https://fpa.ru/ (домен уже проверен)
+[SKIP] https://xn----jtbhoknii0c3bxa.xn--p1ai/ (домен уже проверен)
+[SKIP] https://www.raiffeisen.ru/wiki/protsedura-bankrotstva-fizicheskogo-litsa/ (домен уже проверен)
+[OK] https://sberpravo.ru/blog/bankrotstvo-fizicheskih-lits
+[SKIP] https://svoiluditn.ru/ (домен уже проверен)
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[SKIP] https://pravo163.ru/uslugi/yuridicheskie-uslugi-fizicheskim-litsam/advokat-po-kreditam/bankrotstvo-fizicheskikh-lits/ (домен уже проверен)
+[SKIP] https://www.avito.ru/novosibirsk/predlozheniya_uslug/bankrotstvo_fizicheskih_lits._vykup_dolgov_2871695613 (домен уже проверен)
+[SKIP] https://bankrotcentr.com/ (домен уже проверен)
+[SKIP] https://www.sberbank.ru/ru/person/help/bankrotam (домен уже проверен)
+[SKIP] https://flbankrot.ru/services/ (домен уже проверен)
+
+--- Новосибирск | PAGE 10 ---
+[SKIP] https://aif.ru/boostbook/bankrotstvo-fizicheskikh-lits-v-novosibirske.html (домен уже проверен)
+[OK] https://attorneypartners.ru/uslugi/fizicheskim-litsam/bankrotstvo-fizicheskih-lits/
+[SKIP] https://gorinkirill.ru/ (домен уже проверен)
+[SKIP] https://bankrotserv.ru/obninsk/ (домен уже проверен)
+[SKIP] https://amulex.ru/bankrotstvo (домен уже проверен)
+[SKIP] https://jus-alliance.ru/bankruptcy-fiz (домен уже проверен)
+[SKIP] https://904900.ru/stoimost_proceduri (домен уже проверен)
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[SKIP] https://helpmecentr.ru/tarif (домен уже проверен)
+[SKIP] https://fcbregion.ru/service/bankrotstvo-fizicheskih-licz-s-garantiej/ (домен уже проверен)
+[SKIP] https://osvobodim.com/bankrotstvo-fizicheskix-licz.html (домен уже проверен)
+
+===== ГОРОД: Владивосток =====
+⏳ Ждём 10 секунд перед обработкой...
+
+--- Владивосток | PAGE 1 ---
+[SKIP] https://dolgam.net/articles/bankrotstvo-fizicheskih-lic/skolko-stoit-bankrotstvo-fizicheskogo-lica/ (домен уже проверен)
+[SKIP] https://favorit-consult.ru/article/posledstviya-bankrotstva-fizicheskih-licz-plyusy-i-minusy/ (домен уже проверен)
+[SKIP] https://edin.center/vladivostok/bankrotstvo-fizicheskih-lic (домен уже проверен)
+[OK] https://pravotop.ru/companies/primorskiy-kray
+[SKIP] https://2gis.ru/vladivostok/search/%D0%91%D0%B0%D0%BD%D0%BA%D1%80%D0%BE%D1%82%D1%81%D1%82%D0%B2%D0%BE%20%D1%84%D0%B8%D0%B7%20%D0%BB%D0%B8%D1%86 (домен уже проверен)
+[SKIP] https://2lex.ru/regs/bankrotstvo-fiz-lic-pod-klyuch-vo-vladivostoke/ (домен уже проверен)
+[ERROR] https://finexpert24.ru/vladivostok/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://contralegal.ru/ru/services/pomoshch-chastnym-litsam/bankrotstvo-fizicheskikh-lits (домен уже проверен)
+[CAPTCHA] https://vladivostok.kredita.net/
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[SKIP] https://www.dvitex.ru/poleznoe/bankrotstvo-fizicheskikh-lits/polnaya-stoimost-bankrotstva-fizicheskogo-litsa-kak-pravilno-rasschitat/ (домен уже проверен)
+[SKIP] https://favorit-consult.ru/article/bankrotstvo-fizicheskogo-licza-5-sluchaev-otkaza/ (домен уже проверен)
+[OK] https://www.farpost.ru/vladivostok/service/legal/+/%D0%91%D0%B0%D0%BD%D0%BA%D1%80%D0%BE%D1%82%D1%81%D1%82%D0%B2%D0%BE/
+[OK] https://vladivostok.bankrotconsult.ru/
+[OK] https://spisat-dolgi25.ru/
+
+--- Владивосток | PAGE 2 ---
+[TILDA] https://ligapravosydiya.com/bankrot
+[CAPTCHA] https://vladivostok.glavbankrot.ru/
+[ERROR] https://vladivostok.sovz.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[CAPTCHA] https://xn--80adbhunc2aa3al.xn----dtbeec7ak4ay9j.xn--p1ai/uslugi/bankrotstvo-fizicheskikh-lits/
+[SKIP] https://www.kp.ru/money/uslugi-rossiya/luchshie-kompanii-po-bankrotstvu-fizicheskikh-lits-vo-vladivostoke/ (домен уже проверен)
+[SKIP] https://xn--d1aeec9b.xn--p1ai/vladivostok/banlrotstvo-fl/ (домен уже проверен)
+[ERROR] https://www.vl.ru/agentstvo-po-bankrotstvu -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://edin.center/vladivostok (домен уже проверен)
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[SKIP] https://vc.ru/legal/1768844-luchshie-kompanii-po-bankrotstvu-fizlic-vo-vladivostoke-top-10-na-2025-god (домен уже проверен)
+[SKIP] https://xn--80ajpfhbgomfh1b.xn--p1ai/vladivostok/bankrotstvo-fizicheskih-lic/ (домен уже проверен)
+
+--- Владивосток | PAGE 3 ---
+[CAPTCHA] https://vladivostok.polezniy-yurist.ru/
+[SKIP] https://xn--d1aeec9b.xn--p1ai/vladivostok/ (домен уже проверен)
+[SKIP] https://yandex.ru/maps/75/vladivostok/search/%D0%91%D0%B0%D0%BD%D0%BA%D1%80%D0%BE%D1%82%D1%81%D1%82%D0%B2%D0%BE%20%D1%84%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BB%D0%B8%D1%86%D0%B0/ (домен уже проверен)
+[SKIP] https://www.avito.ru/vladivostok/predlozheniya_uslug/bankrotstvo_fizicheskih_lits._spisanie_dolgov_7694780140 (домен уже проверен)
+[SKIP] https://www.farpost.ru/vladivostok/service/legal/spisanie-dolgov-i-kreditov-bankrotstvo-fizicheskih-fiz-lic-garantija-91951384.html (домен уже проверен)
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[OK] http://vladivostok.bankrotstvo-pod-kluch.ru/
+[SKIP] https://www.sravni.ru/bankrotstvo/region/vladivostok/ (домен уже проверен)
+[OK] https://vdv.fizbankrot.pro/
+[OK] https://vladivostok.fcbg.ru/federalnyi-centr-bankrotstva
+[CAPTCHA] https://vladivostok.urcenterpravo.ru/bankrotstvo-fizicheskih-lic
+
+--- Владивосток | PAGE 4 ---
+[SKIP] https://xn--80ajpfhbgomfh1b.xn--p1ai/vladivostok/bankrotstvo-fizicheskikh-lits-s-zalogovym-imushchestvom/ (домен уже проверен)
+[SKIP] https://zoon.ru/vladivostok/law/yuridicheskaya_sluzhba_edinyj_tsentr_zaschity/ (домен уже проверен)
+[SKIP] https://vladivostok.fcbg.ru/stoimost-bankrotstva (домен уже проверен)
+[SKIP] https://2gis.ru/vladivostok/search/%D0%9F%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%20%D0%B2%20%D0%B1%D0%B0%D0%BD%D0%BA%D1%80%D0%BE%D1%82%D1%81%D1%82%D0%B2%D0%B5%20%D1%84%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85%20%D0%BB%D0%B8%D1%86%20-%20%D1%8E%D1%80%D0%B8%D1%81%D1%82 (домен уже проверен)
+[SKIP] https://vladivostok.sovz.ru/bankrotstvo-fizicheskih-lic/ (домен уже проверен)
+[SKIP] https://vladivostok.bankrotconsult.ru/stoimost-bankrotstva/ (домен уже проверен)
+[SKIP] https://zoon.ru/vladivostok/law/yuridicheskaya_kompaniya_mazer_grupp_na_utkinskoj_ulitse/ (домен уже проверен)
+[SKIP] https://zoon.ru/vladivostok/law/kontora_advokatov_no_83_v_nahodke/ (домен уже проверен)
+[CAPTCHA] https://xn----7sbabhcbkf4bqhi1bja4cjj.xn--p1ai/advokat-po-bankrotstvu-fizicheskikh-lits
+[SKIP] https://vdv.fizbankrot.pro/bankruptcy (домен уже проверен)
+[SKIP] https://aif.ru/boostbook/kompanii-po-bankrotstvu-fizicheskikh-lits-vo-vladivostoke.html (домен уже проверен)
+[SKIP] https://spisat-dolgi25.ru/stoimost-bankrotstva (домен уже проверен)
+[SKIP] https://zoon.ru/vladivostok/law/yuridicheskaya_kompaniya_po_bankrotstvu_fizicheskih_lits_biznes-yurist_v_fokino/ (домен уже проверен)
+[SKIP] https://zoon.ru/vladivostok/business/auditorskaya_kompaniya_audit_loro_na_ulitse_mordovtseva/ (домен уже проверен)
+[SKIP] https://zoon.ru/vladivostok/law/type/osuschestvlenie_bankrotstva/ (домен уже проверен)
+[SKIP] https://zoon.ru/vladivostok/law/yuridicheskaya_kompaniya_po_bankrotstvu_fizicheskih_lits_biznes-yurist_v_partizanske/ (домен уже проверен)
+[SKIP] https://zoon.ru/vladivostok/law/yuridicheskaya_kompaniya_po_bankrotstvu_fizicheskih_lits_biznes-yurist_na_ulitse_uborevicha/ (домен уже проверен)
+[SKIP] https://zoon.ru/vladivostok/law/yuridicheskaya_kompaniya_po_bankrotstvu_fizicheskih_lits_biznes-yurist_v_kavalerovo/ (домен уже проверен)
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[SKIP] https://zoon.ru/vladivostok/law/sovremennaya_zaschita_na_aleutskoj_ulitse/ (домен уже проверен)
+
+--- Владивосток | PAGE 5 ---
+[SKIP] https://www.vbr.ru/bankrotstvo/vladivostok/ (домен уже проверен)
+[OK] https://m.avito.ru/vladivostok/predlozheniya_uslug?f=ASgCAgECBEWYCwciMTAyMDEingsHIjEwMjQxIrSnEgkiMzI0MzM0NCLupxIJIjMyNDMyMTEi
+[SKIP] http://vladivostok.bankrotstvo-pod-kluch.ru/czenyi (домен уже проверен)
+[OK] https://vladivostok.cepod.ru/about
+[OK] https://okbankrotvlk.ru/
+[TILDA] https://okb-group.ru/vladivostok
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[SKIP] https://yandex.ru/maps/org/finansovo_pravovoye_byuro/54503210504/ (домен уже проверен)
+[SKIP] https://xn--80aack7aript.xn--p1ai/%D0%B2%D0%BB%D0%B0%D0%B4%D0%B8%D0%B2%D0%BE%D1%81%D1%82%D0%BE%D0%BA/ (домен уже проверен)
+[CAPTCHA] https://vladivostok.netdolgoff.ru/services/bankrotstvo-fizicheskikh-lits-vo-vladivostoke/
+[SKIP] https://vladivostok.glavbankrot.ru/uslugi/bankrotstvo-fiz-lits (домен уже проверен)
+
+--- Владивосток | PAGE 6 ---
+[TILDA] https://c-bankrot.ru/vladivostok
+[SKIP] https://bankrotstvo.info/companies/city-vladivostok/ (домен уже проверен)
+[SKIP] https://vladivostok.sovz.ru/besplatnoe-bankrotstvo/ (домен уже проверен)
+[CAPTCHA] https://b-urist.ru/
+[SKIP] https://helpmecentr.ru/vladivostok (домен уже проверен)
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[OK] https://bankrotstvo-fizlic.ru/office/vladivostok/
+[CAPTCHA] https://vladivostok.expert21.ru/service/bankrotstvo-fizicheskih-lic/
+[SKIP] https://vladivostok.netdolgoff.ru/services/bankrotstvo-fizicheskikh-lits/ (домен уже проверен)
+[SKIP] https://dolgam.net/articles/regions/primorskiy-kray/ (домен уже проверен)
+[OK] https://urcompanya.ru/sud/bankrotstvo-fizicheskih-lits/
+
+--- Владивосток | PAGE 7 ---
+[SKIP] https://xn--90a1bg.xn--p1ai/ (домен уже проверен)
+[ERROR] https://dolgoff24.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[OK] https://bankrot-tut.ru/vladivostok
+[SKIP] https://www.vl.ru/agentstvo-po-bankrotstvu/okeanskij-43a-branch-510907 (домен уже проверен)
+[OK] https://iprim.ru/company/38526
+[SKIP] https://vladivostok.polezniy-yurist.ru/service/vnesudebnoe-bankrotstvo-fizicheskih-licz/ (домен уже проверен)
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[ERROR] https://vladivostok.vitakon.ru/bankrotstvo/?id_city=603&name_city=%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%B2%D0%BE%D1%81%D1%82%D0%BE%D0%BA -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+[SKIP] https://finuslugi.ru/navigator/kredity/stat_pomogaet-li-bankrotstvo-izbavitsya-ot-dolgov (домен уже проверен)
+[SKIP] https://bankrotstvo-476.ru/uslugi/ (домен уже проверен)
+[ERROR] https://pravo-vl.ru/bankrotstvo-fizicheskih-lic-fiz-lica/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+
+--- Владивосток | PAGE 8 ---
+[OK] https://xn----8sbacgcnzvevggbh5asdob1c5p.xn--p1ai/services/bankrotstvo-fizicheskikh-lits-s-ipotekoy-pod-klyuch/
+[SKIP] https://zoon.ru/vladivostok/law/yuridicheskaya_sluzhba_edinyj_tsentr_zaschity/ (домен уже проверен)
+[OK] https://vladivostok.jsprav.ru/buhgalterskie-uslugi/agentstvo-bukhgalterskogo-soprovozhdeniia/
+[SKIP] https://xn--90a1bg.com/ (домен уже проверен)
+[SKIP] https://zoon.ru/vladivostok/law/ (домен уже проверен)
+[SKIP] https://zoon.ru/vladivostok/law/yuridicheskaya_kompaniya_mazer_grupp_na_utkinskoj_ulitse/ (домен уже проверен)
+[SKIP] https://harant.ru/lawyers/vladivostok/dzyuba-anna-andreevna/ (домен уже проверен)
+[SKIP] https://zoon.ru/vladivostok/law/kontora_advokatov_no_83_v_nahodke/ (домен уже проверен)
+[CAPTCHA] https://zabyurist.ru/uslugi/bankrotstvo-fizicheskikh-lits.php
+[OK] https://originalnoe-reshenie.ru/uslugi/bankrotstvo/
+[SKIP] https://kredita.net/price/ (домен уже проверен)
+[SKIP] https://zoon.ru/vladivostok/law/yuridicheskaya_kompaniya_po_bankrotstvu_fizicheskih_lits_biznes-yurist_na_nahodkinskom_prospekte_v_nahodke/ (домен уже проверен)
+[SKIP] https://zoon.ru/vladivostok/law/advokatskij_kabinet_mitsaj_dg_na_borodinskoj_ulitse/ (домен уже проверен)
+[SKIP] https://zoon.ru/vladivostok/law/kompaniya_prizyvanet/ (домен уже проверен)
+[SKIP] https://zoon.ru/vladivostok/law/yuridicheskaya_kompaniya_po_bankrotstvu_fizicheskih_lits_biznes-yurist_na_ulitse_uborevicha/ (домен уже проверен)
+[SKIP] https://fixbankrot.ru/ (домен уже проверен)
+[SKIP] https://xn--90a1bg.xn--p1ai/offices/tula/ (домен уже проверен)
+[SKIP] https://zoon.ru/vladivostok/law/yuridicheskaya_kompaniya_po_bankrotstvu_fizicheskih_lits_biznes-yurist_v_arseneve/ (домен уже проверен)
+[SKIP] https://zoon.ru/vladivostok/law/yuridicheskaya_kompaniya_yuristy_indasolex/ (домен уже проверен)
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+
+--- Владивосток | PAGE 9 ---
+[CAPTCHA] https://xn--80aalwqglfe.xn----dtbeec7ak4ay9j.xn--p1ai/uslugi/bankrotstvo-fizicheskikh-lits/
+[SKIP] https://www.raiffeisen.ru/wiki/protsedura-bankrotstva-fizicheskogo-litsa/ (домен уже проверен)
+[CAPTCHA] https://paladin-tlt.ru/uslugi-bankrotstva-fizicheskih-lits
+[SKIP] https://www.xn--80abntbpiaiicwf.xn--p1ai/blog/distantsionnoe-bankrotstvo/ (домен уже проверен)
+[SKIP] https://plan-bankrotstva.ru/services/ (домен уже проверен)
+[SKIP] https://www.vtb.ru/articles/gosuslugi/v-chem-sut-bankrotstva/ (домен уже проверен)
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[SKIP] https://favorit-consult.ru/article/posledstviya-procedury-bankrotstva-fizicheskogo-lica/ (домен уже проверен)
+[SKIP] https://www.sberbank.ru/ru/person/help/bankrotam (домен уже проверен)
+[SKIP] https://aif.ru/boostbook/bankrotstvo-fizicheskikh-lits-v-novokuznetske.html (домен уже проверен)
+[SKIP] https://alfabank.ru/help/articles/credit/bankrotstvo-fizicheskikh-lits-v-2023-godu/ (домен уже проверен)
+
+--- Владивосток | PAGE 10 ---
+[CAPTCHA] https://blv.b-urist.ru/
+[SKIP] https://2lex.ru/services/ (домен уже проверен)
+[OK] https://miass.cepod.ru/
+[SKIP] https://bankrotserv.ru/ (домен уже проверен)
+[OK] https://liga.agency/portfolio
+[OK] https://www.gosuslugi.ru/life/details/bankruptcy_of_individuals
+[SKIP] https://www.google.nl/intl/ru/about/products?tab=wh (домен уже проверен)
+[SKIP] https://favorit-consult.ru/ (домен уже проверен)
+[TILDA] https://bezdolgov163.ru/
+[SKIP] https://iprim.ru/store/%D0%BA%D1%80%D0%B5%D0%B4%D0%BE-%D0%B2%D0%BE-%D0%B2%D0%BB%D0%B0%D0%B4%D0%B8%D0%B2%D0%BE%D1%81%D1%82%D0%BE%D0%BA%D0%B5/ (домен уже проверен)
+[SKIP] https://dolgam.net/articles/bankrotstvo-fizicheskih-lic/bankrotstvo-fizicheskih-lic/ (домен уже проверен)
+
+💾 Сохранён файл категории: category11.json
+✅ Файл категории обновлён только уникальными сайтами
+📂 Общая база обновлена: all_results.json
+
+
+===== ИТОГ =====
+
+### RESULT (87) ###
+https://www.xn--80abntbpiaiicwf.xn--p1ai/
+https://www.buhclear.ru/uslugi/bankrotstva-fizicheskih-lits/
+https://strateg.law/soprovozhdenie-bankrotstva-fizicheskih-lic-ceny-procedura-posledstvija-riski/
+https://kuleshina.ru/blog/cost_bankruptcy_individual
+https://sau.expert/bankrotstvo-fizicheskikh-lits/
+https://steveprice.ru/uslugi/yuridicheskie-uslugi/bankrotstvo-fizicheskikh-lits/bankrotstvo-fizicheskikh-lits-posledstviya-dlya-dolzhnika/
+https://bankrotstvo.info/article/bankrotstvo/top-10-kompaniy-po-bankrotstvu-v-moskve/
+https://moskva1.jsprav.ru/bankrotstvo-fizicheskikh-lits/rayon-konkovo/
+https://bamen.ru/moskva/uslugi/delovye_uslugi/22688
+https://gaurt.ru/bankrotstvo-fizicheskikh-lic
+http://l-partners.ru/services/fiz/bankrotstvo-fizicheskikh-lits-/
+https://alfabank.ru/help/articles/credit/bankrotstvo-fizicheskikh-lits-v-2023-godu/
+https://bankrotom.ru/stoimost-bankrotstva-fiz-lic
+https://eotinish.kz/ru/help/42edba4d-a5f5-40af-b92b-a5cbe835a5b4
+https://xn--80apaohbc3aw9e.xn--p1ai/article/bankrotstvo-fizicheskih-lic-mify-i-realnost/
+https://mikhailov.moscow/uslugi/bankrotstvo-fizicheskih-lic
+https://edin.center/irkutsk/bankrotstvo-fizicheskih-lic
+https://konsultaciya-yuristov.ru/yurist-po-bankrotstvu
+https://spisat-dolgi98.ru/
+https://pokadolgi.ru/uslugi/uslugi-bankrotstva-v-sankt-peterburge/
+https://zakonvspb.ru/
+https://www.eclex.ru/
+https://spb.fcbg.ru/
+https://spb.bankrotstvo-pod-kluch.ru/
+http://licobankrot.ru/
+https://jursup.ru/services/uslugi/bankrotstvo-fizicheskikh-lits/
+http://www.kiruchenko.ru/saint-petersburg/fiz-lica-sp.php
+https://ratingbankrot.ru/region/sankt-peterburg
+https://spb.bankrotstvo-476.ru/
+https://www.bankrotstvo911.ru/
+https://xn--h1apee0d.tv/bankrotstvo
+https://aif.ru/boostbook/uslugi-po-bankrotstvu-fizicheskikh-lits-v-spb.html
+https://ilant-pravo.ru/bankrotstvo-fizicheskikh-lic.html
+https://cpfk.ru/
+https://sstumanov.ru/bankrotstvo-fizicheskix-lic-uslugi-yurista-i-advokata/
+https://spbczpp.ru/uslugi-iurista/bankrotstvo-fizicheskich-lits
+https://rostov-na-donu.bankrotconsult.ru/
+https://spisat-dolgi76.ru/rostov
+https://razdorov-bankrotstvo.ru/
+http://yurist-rostovdon.ru/bankrotstvo-yur.licz
+https://apk-pravo.ru/services/fizicheskim-licam/yurist-po-bankrotstvu-fizicheskih-lic/
+https://kazan.bankrotconsult.ru/
+https://904900.ru/stoimost_proceduri
+https://spisat-dolgi03.ru/severobaykalsk
+https://gorinkirill.ru/
+https://osvobodim.com/bankrotstvo-fizicheskix-licz.html
+https://pravo163.ru/uslugi/yuridicheskie-uslugi-fizicheskim-litsam/advokat-po-kreditam/bankrotstvo-fizicheskikh-lits/
+https://spisat-dolgi135.ru/
+https://spisat-dolgi01.ru/
+https://spisat-dolgi18.ru/
+https://us-nachalo.ru/
+https://kemerovo.dolgrus.ru/
+https://mfcalmaz.ru/bankrotstvo-fizicheskih-lic/
+https://group-arcom.ru/services/bankrotstvo/bankrotstvo-fizicheskix-licz
+https://novosibirsk.bankrotconsult.ru/
+https://yurlab.ru/bankrotstvo_grazhdan/
+http://www.legal-novosibirsk.ru/index/bankruptcy_of_individuals/0-95
+https://griasta.ru/bankrotstvo-fizicheskih-lic/
+https://egida-bfl.ru/
+https://spisat-dolgi54.ru/stoimost-bankrotstva
+https://novosibirsk.dolg-centr.ru/
+https://www.vbr.ru/bankrotstvo/novosibirsk/
+https://novosibirsk.fcbg.ru/bankrotstvo-cherez-mfc
+https://nvb.fizbankrot.pro/
+https://uristcenter.com/services/uslugi-bankrot
+https://novosibirsk.flamp.ru/firm/dolgovnet_kompaniya_po_bankrotstvu_fizicheskikh_lic_spisaniyu_zadolzhennostejj-70000001025712597
+https://everest-nsk.ru/page/bankrotstvo-fizicheskih-lic
+https://xn----7sbcf5ajujbreifhbg4r.xn--p1ai/dolzhnikam-bankrotstvo-fizicheskih-lic.html
+https://d-prav.ru/services/bankrotstvo/
+https://sberpravo.ru/blog/bankrotstvo-fizicheskih-lits
+https://attorneypartners.ru/uslugi/fizicheskim-litsam/bankrotstvo-fizicheskih-lits/
+https://pravotop.ru/companies/primorskiy-kray
+https://vladivostok.bankrotconsult.ru/
+https://spisat-dolgi25.ru/
+http://vladivostok.bankrotstvo-pod-kluch.ru/
+https://vdv.fizbankrot.pro/
+https://vladivostok.fcbg.ru/federalnyi-centr-bankrotstva
+https://m.avito.ru/vladivostok/predlozheniya_uslug?f=ASgCAgECBEWYCwciMTAyMDEingsHIjEwMjQxIrSnEgkiMzI0MzM0NCLupxIJIjMyNDMyMTEi
+https://vladivostok.cepod.ru/about
+https://okbankrotvlk.ru/
+https://bankrotstvo-fizlic.ru/office/vladivostok/
+https://urcompanya.ru/sud/bankrotstvo-fizicheskih-lits/
+https://bankrot-tut.ru/vladivostok
+https://xn----8sbacgcnzvevggbh5asdob1c5p.xn--p1ai/services/bankrotstvo-fizicheskikh-lits-s-ipotekoy-pod-klyuch/
+https://originalnoe-reshenie.ru/uslugi/bankrotstvo/
+https://miass.cepod.ru/
+https://liga.agency/portfolio
+
+### TILDA (13) ###
+https://chaodolgspb.ru/fz
+https://au.spb.ru/o_kompanii
+https://uk-rostbankrot.ru/about
+https://uprava-tm.ru/uslugi/bankrotstvo
+https://opora54.ru/bankrotstvo-fizicheskih-lic
+https://finprav.com/bankrotstvo-fizicheskih-lic
+https://xn--d1ahbiufcfh8j.xn--p1ai/
+https://xn--80agg1abfrufe.xn--p1ai/
+https://zaymam.net/page16442764.html
+https://ligapravosydiya.com/bankrot
+https://okb-group.ru/vladivostok
+https://c-bankrot.ru/vladivostok
+https://bezdolgov163.ru/
+
+### CAPTCHA (31) ###
+https://moskva.polezniy-yurist.ru/
+https://msk-legal.ru/bankrotstvo-fizicheskih-licz-v-moskve/
+https://moscowcentrow.ru/yuridicheskie-uslugi/bankrotstvo-fizicheskix-lic/
+https://mosrst.ru/juridicheskie-uslugi/vse-o-bankrotstve-fizicheskih-lic-ot-njuansov-i-etapov-procedury-do-stoimosti-i-posledstvij
+https://www.arbitr-spb.ru/bankrotstvo/fizlic/
+https://bereganevy.ru/yur-uslugi/bankrotstvo-fizlits/
+https://xn--90a1af.xn----dtbeec7ak4ay9j.xn--p1ai/uslugi/bankrotstvo-fizicheskikh-lits/
+https://meritum.ru/uslugi/praktika-bankrotstva/bankrotstvo-fizicheskih-lic/
+https://petrpravo.ru/bankrotstvo
+https://bp-pravo.ru/services/bankrotstvo-grazhdan
+https://spb.polezniy-yurist.ru/
+https://ask-aurora.ru/bankrotstvo-fizicheskih-lic
+https://advokat-help.spb.ru/uslugi-advokata/arbitrazhnyj-advokat-v-spb/po-bankrotstvu-fizlic/
+https://sankt-peterburg.netdolgoff.ru/services/bankrotstvo-fizicheskikh-lits/
+https://rostov-na-donu.netdolgoff.ru/
+https://xn---62-5cde0a7abylniflmg5p.xn--p1ai/nashi-uslugi/
+https://xn--80ajpfhbgomfh1b.xn--p1ai/novosibirsk/stoimost-protsedury-bankrotstva-fizicheskogo-litsa-pod-klyuch/
+https://novosibirsk.netdolgoff.ru/services/bankrotstvo-fizicheskikh-lits/
+https://yrist-kollegia39.ru/bankrotstvo-fiz-licz/
+https://vladivostok.kredita.net/
+https://vladivostok.glavbankrot.ru/
+https://xn--80adbhunc2aa3al.xn----dtbeec7ak4ay9j.xn--p1ai/uslugi/bankrotstvo-fizicheskikh-lits/
+https://vladivostok.polezniy-yurist.ru/
+https://vladivostok.urcenterpravo.ru/bankrotstvo-fizicheskih-lic
+https://xn----7sbabhcbkf4bqhi1bja4cjj.xn--p1ai/advokat-po-bankrotstvu-fizicheskikh-lits
+https://vladivostok.netdolgoff.ru/services/bankrotstvo-fizicheskikh-lits-vo-vladivostoke/
+https://vladivostok.expert21.ru/service/bankrotstvo-fizicheskih-lic/
+https://zabyurist.ru/uslugi/bankrotstvo-fizicheskikh-lits.php
+https://xn--80aalwqglfe.xn----dtbeec7ak4ay9j.xn--p1ai/uslugi/bankrotstvo-fizicheskikh-lits/
+https://paladin-tlt.ru/uslugi-bankrotstva-fizicheskih-lits
+https://blv.b-urist.ru/
+
+### HIDDEN_CAPTCHA (3) ###
+https://stepanovgroup.ru/service/bankrotstvo-fiz-lic/
+https://bezkreditoff.ru/
+https://novosibirsk.top-bankrotstvo.ru/
+
+### ERROR (121) ###
+https://allbankrot.ru/company/bankrot-konsalt/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://2lex.ru/zakon-o-bankrotstve-fiz-litz/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://bankrotserv.ru/moscow/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://favorit-consult.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://xn----dtbeec7ak4ay9j.xn--p1ai/uslugi/bankrotstvo-fizicheskikh-lits/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://bolshoedelo.com/services/kredit/bankrotstvo-fizicheskikh-lits/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://dolgam.net/uslugi/bankrotstvo-fizicheskih-lic/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://www.google.nl/intl/ru/about/products?tab=wh -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://www.dvitex.ru/service_fiz/bankrotstvo-fizicheskikh-lits/bankrotstvo-fizicheskikh-lits/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://aristokrat.group/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://sovz.ru/bankrotstvo-fizicheskih-lic/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://nechaev-partners.ru/private-clients/bankrotstvo-grazhdan-i-ip/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://kompasprava.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://xn--80aack7aript.xn--p1ai/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://proffbankrot.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://uslugi.yandex.ru/213-moscow/category/yuristyi/kreditnyie-sporyi/bankrotstvo-fizicheskih-lits--3300 -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://bankirro.ru/service/bankrotstvo-fizicheskih-lits/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://ur-moscow.ru/bankrotstvo-fizicheskih-lits-v-moskve/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://kredita.net/bankrotstvo/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://osnovamoscow.ru/uslugi.php -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://advokat-osherov.ru/praktiki/bankrotstvo-fizicheskikh-lic/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://www.labai.ru/services/bankruptcy/turnkey-personal-bankruptcy-service/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://notiss.ru/bankrotstvo-fizicheskih-lits/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://dtf.ru/luchshii-rating/3248664-bankrotstvo-fizicheskih-lic-v-moskve-i-podmoskove-top-luchshih-yuridicheskih-kompanii-v-2025-godu -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://xn--d1aeec9b.xn--p1ai/moskva/vnesudebnoe-bankrotstvo-fl/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://www.1-urist.ru/bankrotstvo/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://www.nalog.gov.ru/rn77/taxation/bankruptcy/citizen_bankruptcy/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://fpa.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://blog.domclick.ru/nedvizhimost/post/bankrotstvo-fizlic-posledstviya-i-ogranicheniya-o-kotoryh-vazhno-znat -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://do.rea.ru/distantsionnoe-obuchenie/bankrotstvo-fizicheskih-lits -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://xn--h1alcedd.xn--d1aqf.xn--p1ai/instructions/bankrotstvo-fizicheskikh-lits-protsedura-i-posledstviya/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://fcbg.ru/Usloviya-bankrotstva -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://zarya.ru/blog/oformit-bankrotstvo-cherez-gosuslughi -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://stmaina.gosuslugi.ru/dlya-zhiteley/novosti-i-reportazhi/novosti-193_1691.html -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://rskrf.ru/tips/eksperty-obyasnyayut/protsedura-bankrotstva-kak-prokhodit/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://xn--43-jlcennldkec6cj0j.xn--p1ai/mfc/news/dosudebnoe-bankrotstvo-fizicheskikh-lits-besplatno-tolko-v-mfts-.html -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://beladm.gosuslugi.ru/dlya-zhiteley/novosti-i-reportazhi/novosti-193_1264.html -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://spb.b-urist.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://spb.kredita.net/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://flbankrot.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+http://ibankrupt.ru/ -> Message: Reached error page: about:neterror?e=dnsNotFound&u=http%3A//ibankrupt.ru/&c=UTF-8&d=%D0%9C%D1%8B%20%D0%BD%D0%B5%20%D0%BC%D0%BE%D0%B6%D0%B5%D0%BC%20%D0%BF%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B8%D1%82%D1%8C%D1%81%D1%8F%20%D0%BA%20%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80%D1%83%20ibankrupt.ru.
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+UnknownError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:961:5
+checkReadyState@chrome://remote/content/marionette/navigate.sys.mjs:59:24
+onNavigation@chrome://remote/content/marionette/navigate.sys.mjs:348:39
+emit@resource://gre/modules/EventEmitter.sys.mjs:156:19
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteEventsParent.sys.mjs:33:25
+
+https://k-finansist.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://dolzhnikov.net/regions/bankrotstvo-fizicheskih-lic-spb/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://prava-potrebitela.ru/uslugi/bankrotstvo-fizicheskogo-lica/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://moepravo.pro/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://laptova.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://spb.sovz.ru/bankrotstvo-fizicheskih-lic/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://biletiz.online/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://yurist-spb.info/yurist-po-bankrotstvu/advokat-po-bankrotstvu-fizicheskikh-lits -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://i-bankrot.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://xn--80abe5aohbnkjb.xn--p1acf/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://old.gu.spb.ru/mfc/news/828489/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://logosinfo.spb.ru/bankrotstvo-fizicheskih-lic-spb/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://pravo.legal/indexfiz/bankrotstvo/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://cka.spb.ru/uslugi/grazhdanskie-dela/bankrotstvo-fizicheskih-lic/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://bankiros.ru/bankrotstvo/fizlic/spb -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://bankrotstvo-tut.ru/bankrotstvo-fizicheskix-licz/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://roslex.ru/services/individual/bankrotstvo-fizicheskikh-lits/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://kreditvredit.ru/services/spisanie-dolgov-s-fiz-litsa/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://rezultat78.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://pravaton.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://yrcreditrostov.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://spisat-dolgi61.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://donjurist.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://rnd.b-urist.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://rostov-na-donu.kredita.net/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://iqrus.ru/rostov-na-donu/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://stop-dolg.ru/articles/uslugi-v-regionakh/bankrotstvo-grazhdanina-v-rostove-na-donu/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://rostov-na-donu.polezniy-yurist.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://rs161.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://liniaprava161.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://xn---61-5cdvec2cmq8h.xn--p1ai/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://xn--80aewejfjigu.xn--p1ai/uslugi/bankrotstvo-yuridicheskogo-lica/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://rostov.flamp.ru/firm/edinyjj_centr_zashhity_yuridicheskaya_sluzhba-70000001031675694 -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://dolzhnikov-net.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://ukmaximum.ru/consultation/consultation-bankrostvo-fizicheskih-lic -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://www.mfcrnd.ru/index.php?ELEMENT_ID=7048 -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://kazan-bankrot.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://pravoe-delo.su/page17226019.html -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://kzn.b-urist.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://tatyurgarant.ru/uslugi/dlya-grajdan/bankrotstvo-grajdan -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://krispa.ru/services/fizicheskim-licam/bankrotstvo/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://yuristy.tatar/category/iuristy-po-bankrotstvu/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://svobodaotdolgov.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://kazan.kredita.net/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://fpk-alternativa.ru/bankrotstvo -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://bankrotcentr.com/fiz-litsa/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://www.malyk.com.ua/ru/service/civil-disputes/bankrutstvo-fizychnyh-osib -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://contralegal.ru/ru/services/pomoshch-chastnym-litsam/bankrotstvo-fizicheskikh-lits -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://mfc-amur.ru/servicesmenu/bankrotstvo/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://xn----dtbgeazl0m.xn--p1ai/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://xn----jtbhoknii0c3bxa.xn--p1ai/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://verita.agency/bankrotstvo -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://kvadratkurilina.ru/chelyabinsk/bankrupt-services/besplatnaya-konsultatsiya-po-bankrotstvu/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://xn--h1aeawgfg.xn----dtbeec7ak4ay9j.xn--p1ai/uslugi/bankrotstvo-fizicheskikh-lits/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://kazan.myguru.ru/services/pomoshch-yurista/bankrotstvo-fizicheskikh-lits/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://kzn.bankrotof.net/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://financentr.ru/bankrotstvo-pod-klyuch -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://fcbregion.ru/service/bankrotstvo-fizicheskih-licz-s-garantiej/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://www.gestion.ru/likvidatsiya-firm/bankrotstvo-fizlic/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://svoiluditn.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://fixbankrot.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://spisat-dolgi55.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://mfc.tatarstan.ru/others/insolvency/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://jus-alliance.ru/bankruptcy-fiz -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://kazan.polezniy-yurist.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://kazan.bankrotstvo-pod-kluch.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://grade.law/services/bankrotstvo-fizlic -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://xn-----6kcaciuoocuevpdbitj2byw.xn--p1ai/services/bankruptcy-of-individuals/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://kazan.mfcfin.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://zilantgroup.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://legalmethod.pro/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://novosibirsk.kredita.net/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://xn--90absbknhbvge.xn----dtbeec7ak4ay9j.xn--p1ai/uslugi/bankrotstvo-fizicheskikh-lits/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://bankrotoff.org/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://novosibirsk.glavbankrot.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://finexpert24.ru/vladivostok/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://vladivostok.sovz.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://dolgoff24.ru/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://vladivostok.vitakon.ru/bankrotstvo/?id_city=603&name_city=%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%B2%D0%BE%D1%81%D1%82%D0%BE%D0%BA -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
+https://pravo-vl.ru/bankrotstvo-fizicheskih-lic-fiz-lica/ -> Message: Navigation timed out after 15000 ms
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+TimeoutError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:847:5
+bail@chrome://remote/content/shared/Sync.sys.mjs:440:19
+
